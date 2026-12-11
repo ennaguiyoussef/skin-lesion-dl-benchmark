@@ -1,0 +1,21 @@
+# Model weights & checkpoints
+*.pt
+*.pth
+*.ckpt
+*.h5
+
+# Large datasets & archives
+*.zip
+*.tar.gz
+*.jpg
+*.jpeg
+*.png
+data/HAM500/
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
